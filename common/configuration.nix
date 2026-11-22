@@ -41,6 +41,7 @@
     git
     waybar
     jetbrains.idea
+    cf
   ];
 
   system.stateVersion = "24.05";

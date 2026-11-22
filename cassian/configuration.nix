@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 
 {
   networking.hostName = "cassian";
@@ -14,6 +14,20 @@
       Type = "oneshot";
       ExecStart = "${pkgs.bash}/bin/bash -c 'echo GPP0 > /proc/acpi/wakeup && echo GPP8 > /proc/acpi/wakeup'";
       RemainAfterExit = true;
+    };
+  };
+
+  # Keep the driver loaded so settings like the power limit stick
+  hardware.nvidia.nvidiaPersistenced = true;
+
+  # Set GPU power limit on boot and after resume
+  systemd.services.nvidia-power-limit = {
+    description = "Set NVIDIA GPU power limit";
+    wantedBy = [ "multi-user.target" "post-resume.target" ];
+    after = [ "nvidia-persistenced.service" "post-resume.target" ];
+    serviceConfig = {
+      Type = "oneshot";
+      ExecStart = "${config.hardware.nvidia.package.bin}/bin/nvidia-smi -pl 150";
     };
   };
 }
