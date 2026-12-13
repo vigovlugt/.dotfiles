@@ -35,6 +35,7 @@
         url = "https://${host}";
         interval = "1m";
         conditions = [
+          "[CONNECTED] == true" # timeouts would otherwise pass [STATUS] < 500 (status 0)
           "[STATUS] < 500"
           "[CERTIFICATE_EXPIRATION] > 168h"
         ];
