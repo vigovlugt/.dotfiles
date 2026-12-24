@@ -17,6 +17,7 @@
     ./services/miniflux.nix
     ./services/karakeep.nix
     ./services/immich.nix
+    ./services/paperless.nix
     ./services/open-webui.nix
     ./services/searxng.nix
     ./services/syncthing.nix
