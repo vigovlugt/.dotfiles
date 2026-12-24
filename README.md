@@ -6,7 +6,7 @@
 4. Copy `cat /etc/nixos/hardware-configuration.nix` to local machine and add it to modules
 5. Add ssh to `nano /etc/nixos/configuration.nix`
 6. Run `sudo nixos-rebuild switch`
-7. On desktop run `nixos-rebuild switch --flake .#NIXOSSYSTEM --target-host root@IP --build-host localhost`
+7. On desktop run `nixos-rebuild switch --flake .#NIXOSSYSTEM --target-host root@IP`
 
 ## Anakin configuration
 

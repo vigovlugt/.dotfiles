@@ -44,6 +44,7 @@
 
   users.users.vigovlugt.openssh.authorizedKeys.keys = [
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMMoSFdoJdNFgDvjxrlGZW+oi8mOZA++9g4wI3t8oTPJ cassian"
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEIaa6XTYpOph1E1NW+NAvdzhUdRwCdELQCOX7HbSfoV r2d2"
   ];
   users.users.root.openssh.authorizedKeys.keys = [
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMMoSFdoJdNFgDvjxrlGZW+oi8mOZA++9g4wI3t8oTPJ cassian"
