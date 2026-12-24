@@ -1,8 +1,9 @@
-{ ... }:
+{ pkgs, ... }:
 
 {
   services.opencloud = {
     enable = true;
+    package = pkgs.opencloud;
     environment = {
       PROXY_TLS = "false";
       ADMIN_PASSWORD = "admin";

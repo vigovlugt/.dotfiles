@@ -46,11 +46,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1771687863,
-        "narHash": "sha256-METx2ADpJumIse+FZatTy98ccUBi5wBmJzUPui0rPE4=",
+        "lastModified": 1797686358,
+        "narHash": "sha256-eBd1hUzDCdI8sGNeL02vcaeC6xnnu6dLY3pzo5Tt5Qc=",
         "ref": "refs/heads/main",
-        "rev": "12e7298e7f736fd927eff395bf02b581656afe70",
-        "revCount": 27,
+        "rev": "ac72fbdcce7cb86d29b8df1db463b286fc104f7a",
+        "revCount": 31,
         "type": "git",
         "url": "ssh://git@github.com/vigovlugt/galactus.git"
       },
