@@ -3,7 +3,6 @@
 {
   home.packages = with pkgs; [
     discord
-    vesktop
     spotify
     vscode
     # zed-editor
@@ -19,10 +18,8 @@
     fd
     bat
     google-chrome
-    qbittorrent
     vlc
     libwebp
-    slack
     bombardier
     air
     websocat
@@ -33,9 +30,7 @@
     # jellyfin-media-player
     pulumi
     pulumiPackages.pulumi-nodejs
-    arduino-ide
     arduino-cli
-    heroic
     android-tools
     proton-vpn-cli
 

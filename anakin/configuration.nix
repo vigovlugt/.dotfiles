@@ -12,14 +12,11 @@
     ./services/caddy.nix
     ./services/home-assistant.nix
     ./services/opencloud.nix
-    ./services/couchdb.nix
     ./services/postgresql.nix
     ./services/miniflux.nix
     ./services/karakeep.nix
     ./services/immich.nix
     ./services/paperless.nix
-    ./services/open-webui.nix
-    ./services/searxng.nix
     ./services/syncthing.nix
     ./services/restic.nix
     ./services/galactus.nix

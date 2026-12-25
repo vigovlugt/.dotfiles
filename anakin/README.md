@@ -16,10 +16,6 @@ After reinstalling anakin, its SSH host key changes: update `anakin` in `secrets
 
 ## Setup
 
-### CouchDB
-
-1. export hostname=anakin:5984 export username=admin export password=admin && curl -s https://raw.githubusercontent.com/vrtmrz/obsidian-livesync/main/utils/couchdb/couchdb-init.sh | bash
-
 ### Syncthing
 
 GUI password and node identity (`cert.pem`, `key.pem`) are in `secrets/syncthing-*.age`. To generate a new node identity:
@@ -69,9 +65,9 @@ HEALTHCHECKSIO_UUID=""
 2. Run `sudo -E restic init`
 
 ```
-systemctl stop couchdb opencloud
-restic backup /var/lib/opencloud /var/lib/couchdb
-systemctl start couchdb opencloud
+systemctl stop opencloud
+restic backup /var/lib/opencloud
+systemctl start opencloud
 restic forget --keep-daily 7 --keep-weekly 4 --keep-monthly 6 --prune
 ```
 

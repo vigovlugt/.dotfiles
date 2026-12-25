@@ -14,7 +14,6 @@ in
   "restic.env.age".publicKeys = all;
   "miniflux.env.age".publicKeys = all;
   "galactus.env.age".publicKeys = all;
-  "searxng.env.age".publicKeys = all;
   "syncthing-key.pem.age".publicKeys = all;
   "syncthing-cert.pem.age".publicKeys = all;
   "syncthing-gui-password.age".publicKeys = all;

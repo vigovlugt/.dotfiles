@@ -23,12 +23,12 @@
 
     script = ''
       echo "Stopping services..."
-      systemctl stop opencloud couchdb postgresql immich-server open-webui syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers
+      systemctl stop opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers
 
-      trap "echo 'Restarting services...'; systemctl start opencloud couchdb postgresql immich-server open-webui syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers" EXIT
+      trap "echo 'Restarting services...'; systemctl start opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers" EXIT
 
       echo "Starting backup..."
-      restic backup /var/lib/opencloud /var/lib/couchdb /var/lib/postgresql /var/lib/immich /var/lib/open-webui /var/lib/syncthing /var/lib/paperless /var/lib/karakeep --exclude /var/lib/immich/thumbs --exclude /var/lib/immich/encoded-video
+      restic backup /var/lib/opencloud /var/lib/postgresql /var/lib/immich /var/lib/syncthing /var/lib/paperless /var/lib/karakeep --exclude /var/lib/immich/thumbs --exclude /var/lib/immich/encoded-video
     '';
   };
 

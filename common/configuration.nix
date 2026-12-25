@@ -40,7 +40,6 @@
     wget
     git
     waybar
-    jetbrains.idea
     cf
   ];
 
