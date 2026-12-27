@@ -97,6 +97,24 @@ function setupHealthchecksIO() {
     },
     { provider: hcProvider }
   );
+
+  // Pinged every 5 minutes by anakin; alerts when anakin itself is down
+  new healthchecksio.Check(
+    "anakin-heartbeat",
+    {
+      name: "Anakin Heartbeat",
+      slug: "anakin-heartbeat",
+      timeout: 300,
+      grace: 600,
+      channels: [
+        healthchecksio.getChannelOutput(
+          { kind: "email" },
+          { provider: hcProvider }
+        ).id,
+      ],
+    },
+    { provider: hcProvider }
+  );
 }
 setupHealthchecksIO();
 

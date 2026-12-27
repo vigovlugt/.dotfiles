@@ -46,6 +46,32 @@ PRIVATE_SITE_1="" # host of a site to monitor that should not be public
 
 Create the admin user once: `sudo paperless-manage createsuperuser`. Documents dropped in `/var/lib/paperless/consume` are imported.
 
+### Koito and multi-scrobbler
+
+multi-scrobbler sends Spotify plays to Koito. `secrets/koito.env.age` (only used on first start):
+
+```bash
+KOITO_DEFAULT_USERNAME="vigovlugt"
+KOITO_DEFAULT_PASSWORD=""
+```
+
+`secrets/multi-scrobbler.env.age`, using the "multi-scrobbler" app from https://developer.spotify.com/dashboard with redirect URI `https://multi-scrobbler.vigovlugt.com/callback`:
+
+```bash
+SPOTIFY_CLIENT_ID=""
+SPOTIFY_CLIENT_SECRET=""
+KOITO_TOKEN="" # Koito > Settings > API Keys
+ADMIN_SETUP_PW="" # password of the admin user
+```
+
+Then log in to multi-scrobbler and click (Re)authenticate on the Spotify card.
+
+To import Spotify history, put `Streaming_History_Audio_*.json` in `/var/lib/private/koito/import` and restart koito.
+
+### Heartbeat
+
+Pings the `anakin-heartbeat` check from `infra/` every 5 minutes, using `HEALTHCHECKSIO_PING_KEY` from the restic secret.
+
 ### Backup
 
 `secrets/restic.env.age`:

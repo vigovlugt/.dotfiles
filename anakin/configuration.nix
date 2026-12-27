@@ -21,6 +21,9 @@
     ./services/restic.nix
     ./services/galactus.nix
     ./services/gatus.nix
+    ./services/heartbeat.nix
+    ./services/koito.nix
+    ./services/multi-scrobbler.nix
   ];
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
