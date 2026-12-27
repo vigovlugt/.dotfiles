@@ -74,6 +74,12 @@ A fresh install creates the admin `demo@dawarich.app` with password `safepasswor
 
 To get place names, set `PHOTON_API_HOST` in `services.dawarich.environment`. This sends every location to that server.
 
+### Radicale
+
+CalDAV and CardDAV server at `https://radicale.vigovlugt.com`. Create calendars and address books in its web interface, then add that URL with the same login in the client (DAVx5, Thunderbird).
+
+Users are in `secrets/radicale-users.age`, one `user:password` per line. Look up the password with `agenix -d radicale-users.age`.
+
 ### Heartbeat
 
 Pings the `anakin-heartbeat` check from `infra/` every 5 minutes, using `HEALTHCHECKSIO_PING_KEY` from the restic secret.
