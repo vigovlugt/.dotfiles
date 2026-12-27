@@ -40,6 +40,8 @@
           "8C ED 9C 1E" = "spotify:album:5s0rmjP8XOPhP6HhqOhuyC"; # Stoney
           "7C E1 E2 2E" = "spotify:album:1G40QqbxYWEeelWqf4hpbI"; # Breakfast in America
           "BD 35 9D 1E" = "spotify:album:6pTMhQX8gt1xegiIwo3Ekb"; # Fire on Marzz
+          # TODO: add Astroworld
+          # TODO: add Desire, I Want to Turn Into You
         };
       };
     };
