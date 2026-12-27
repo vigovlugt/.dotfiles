@@ -1,6 +1,10 @@
 { config, pkgs, ... }:
 
 {
+  imports = [
+    ../modules/nixos/sunshine.nix
+  ];
+
   networking.hostName = "cassian";
 
   services.tailscale.extraSetFlags = [ "--accept-dns=false" ];
