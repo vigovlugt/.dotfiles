@@ -14,6 +14,7 @@ in
   "restic.env.age".publicKeys = all;
   "miniflux.env.age".publicKeys = all;
   "galactus.env.age".publicKeys = all;
+  "dawarich-login.env.age".publicKeys = all; # not used by the config
   "koito.env.age".publicKeys = all;
   "multi-scrobbler.env.age".publicKeys = all;
   "syncthing-key.pem.age".publicKeys = all;

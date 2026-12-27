@@ -68,6 +68,12 @@ Then log in to multi-scrobbler and click (Re)authenticate on the Spotify card.
 
 To import Spotify history, put `Streaming_History_Audio_*.json` in `/var/lib/private/koito/import` and restart koito.
 
+### Dawarich
+
+A fresh install creates the admin `demo@dawarich.app` with password `safepassword`: change both immediately. The current login is in `secrets/dawarich-login.env.age`, which is only a note and not used by the config.
+
+To get place names, set `PHOTON_API_HOST` in `services.dawarich.environment`. This sends every location to that server.
+
 ### Heartbeat
 
 Pings the `anakin-heartbeat` check from `infra/` every 5 minutes, using `HEALTHCHECKSIO_PING_KEY` from the restic secret.

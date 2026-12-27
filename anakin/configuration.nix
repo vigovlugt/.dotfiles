@@ -20,6 +20,7 @@
     ./services/syncthing.nix
     ./services/restic.nix
     ./services/galactus.nix
+    ./services/dawarich.nix
     ./services/gatus.nix
     ./services/heartbeat.nix
     ./services/koito.nix

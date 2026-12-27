@@ -22,13 +22,14 @@
     };
 
     script = ''
+      # dawarich-web.socket must stop too: a request would start Dawarich and PostgreSQL mid-backup
       echo "Stopping services..."
-      systemctl stop opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers miniflux home-assistant koito multi-scrobbler
+      systemctl stop opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers miniflux home-assistant koito multi-scrobbler dawarich-web.socket dawarich-web dawarich-sidekiq-all
 
-      trap "echo 'Restarting services...'; systemctl start opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers miniflux home-assistant koito multi-scrobbler" EXIT
+      trap "echo 'Restarting services...'; systemctl start opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers miniflux home-assistant koito multi-scrobbler dawarich-web.socket dawarich-web dawarich-sidekiq-all" EXIT
 
       echo "Starting backup..."
-      restic backup /var/lib/opencloud /var/lib/postgresql /var/lib/immich /var/lib/syncthing /var/lib/paperless /var/lib/karakeep /var/lib/hass /var/lib/private/koito /var/lib/private/multi-scrobbler --exclude /var/lib/immich/thumbs --exclude /var/lib/immich/encoded-video
+      restic backup /var/lib/opencloud /var/lib/postgresql /var/lib/immich /var/lib/syncthing /var/lib/paperless /var/lib/karakeep /var/lib/hass /var/lib/private/koito /var/lib/private/multi-scrobbler /var/lib/dawarich --exclude /var/lib/immich/thumbs --exclude /var/lib/immich/encoded-video
     '';
   };
 
