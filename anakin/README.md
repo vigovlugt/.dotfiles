@@ -42,6 +42,14 @@ GMAIL_APP_PASSWORD=""
 PRIVATE_SITE_1="" # host of a site to monitor that should not be public
 ```
 
+### OpenCloud
+
+`secrets/opencloud.env.age` (only used on first start; after that, change the password in OpenCloud itself):
+
+```bash
+ADMIN_PASSWORD='' # password of the admin user
+```
+
 ### Paperless
 
 Create the admin user once: `sudo paperless-manage createsuperuser`. Documents dropped in `/var/lib/paperless/consume` are imported.

@@ -17,6 +17,7 @@ in
   "dawarich-login.env.age".publicKeys = all; # not used by the config
   "koito.env.age".publicKeys = all;
   "multi-scrobbler.env.age".publicKeys = all;
+  "opencloud.env.age".publicKeys = all;
   "radicale-users.age".publicKeys = all;
   "syncthing-key.pem.age".publicKeys = all;
   "syncthing-cert.pem.age".publicKeys = all;

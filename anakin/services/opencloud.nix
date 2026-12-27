@@ -1,12 +1,14 @@
-{ pkgs, ... }:
+{ config, pkgs, ... }:
 
 {
+  age.secrets.opencloud-env.file = ../secrets/opencloud.env.age;
+
   services.opencloud = {
     enable = true;
     package = pkgs.opencloud;
+    environmentFile = config.age.secrets.opencloud-env.path;
     environment = {
       PROXY_TLS = "false";
-      ADMIN_PASSWORD = "admin";
     };
     url = "https://opencloud.vigovlugt.com";
   };
