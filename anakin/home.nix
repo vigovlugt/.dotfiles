@@ -8,6 +8,7 @@
     ../modules/home/neovim.nix
     ../modules/home/zoxide.nix
     ../modules/home/karakeep.nix
+    ../modules/home/immich.nix
     ../modules/home/mcp.nix
     ../modules/home/miniflux.nix
     ../modules/home/paperless.nix

@@ -45,6 +45,11 @@
     file = ./secrets/miniflux-api-key.age;
     owner = "vigovlugt";
   };
+  # Used by modules/home/immich.nix
+  age.secrets.immich-api-key = {
+    file = ./secrets/immich-api-key.age;
+    owner = "vigovlugt";
+  };
 
   services.tailscale.extraSetFlags = [ "--accept-dns=false" ];
 

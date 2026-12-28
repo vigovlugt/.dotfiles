@@ -108,6 +108,8 @@ Home Assistant needs the Model Context Protocol integration, added in its web in
 
 `modules/home/miniflux.nix` adds a community Miniflux server, which also runs on the client. Each host has its own key, named `<host>-mcp` under the `vigovlugt` account (not `admin`, which has no feeds), in `miniflux-api-key.age`.
 
+`modules/home/immich.nix` adds a community Immich server, which also runs on the client. Each host has its own key with all permissions, named `<host>-mcp` in Immich, in `immich-api-key.age`.
+
 `modules/home/browse.nix` adds browse, which lets agents use Firefox. It is only on cassian, since it needs a desktop.
 
 ### Claude Code Remote Control

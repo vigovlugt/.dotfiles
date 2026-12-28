@@ -29,4 +29,5 @@ in
   "paperless-token.age".publicKeys = all;
   "radicale-password.age".publicKeys = all;
   "miniflux-api-key.age".publicKeys = all;
+  "immich-api-key.age".publicKeys = all;
 }
