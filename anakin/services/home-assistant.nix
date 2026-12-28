@@ -23,6 +23,8 @@
     };
   };
 
+  networking.firewall.allowedTCPPorts = [ 8123 ]; # direct access over the LAN
+
   services.caddy.virtualHosts."hass.vigovlugt.com".extraConfig = ''
     reverse_proxy :8123
   '';

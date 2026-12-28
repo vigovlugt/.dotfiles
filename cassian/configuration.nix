@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, lib, pkgs, ... }:
 
 {
   imports = [
@@ -6,6 +6,11 @@
   ];
 
   networking.hostName = "cassian";
+
+  # /boot is only 96 MB and shared with Windows, so keep the initrd small and few generations
+  boot.initrd.compressor = "xz";
+  boot.initrd.compressorArgs = [ "--check=crc32" "--lzma2=dict=8MiB" "-9e" ];
+  boot.loader.systemd-boot.configurationLimit = lib.mkForce 2;
 
   # There is no SSH host key (sshd is off), so decrypt secrets with the user key
   age.identityPaths = [ "/home/vigovlugt/.ssh/id_ed25519" ];
