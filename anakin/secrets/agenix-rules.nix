@@ -26,4 +26,5 @@ in
   "dawarich-api-key.age".publicKeys = all;
   "karakeep-api-key.age".publicKeys = all;
   "home-assistant-token.age".publicKeys = all;
+  "paperless-token.age".publicKeys = all;
 }

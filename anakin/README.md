@@ -102,6 +102,8 @@ Home Assistant needs the Model Context Protocol integration, added in its web in
 
 `modules/home/karakeep.nix` adds the Karakeep server, which runs on the client. Update it together with Karakeep. Each host has its own API key, named `<host>-mcp` in Karakeep, in `karakeep-api-key.age`.
 
+`modules/home/paperless.nix` adds a community Paperless server, which runs on the client. Update it together with Paperless, and read its changes first. Paperless has one API token per account (user menu > My Profile), so `paperless-token.age` is the same on both hosts.
+
 `modules/home/browse.nix` adds browse, which lets agents use Firefox. It is only on cassian, since it needs a desktop.
 
 ### Claude Code Remote Control

@@ -5,5 +5,6 @@
     ../modules/home/browse.nix
     ../modules/home/karakeep.nix
     ../modules/home/mcp.nix
+    ../modules/home/paperless.nix
   ];
 }

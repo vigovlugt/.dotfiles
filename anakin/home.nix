@@ -9,6 +9,7 @@
     ../modules/home/zoxide.nix
     ../modules/home/karakeep.nix
     ../modules/home/mcp.nix
+    ../modules/home/paperless.nix
   ];
 
   home.packages = with pkgs; [

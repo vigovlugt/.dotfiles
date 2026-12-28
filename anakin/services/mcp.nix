@@ -21,4 +21,9 @@
     file = ../secrets/home-assistant-token.age;
     owner = "vigovlugt";
   };
+  # The account's only API token, the same one as on cassian, used by modules/home/paperless.nix
+  age.secrets.paperless-token = {
+    file = ../secrets/paperless-token.age;
+    owner = "vigovlugt";
+  };
 }

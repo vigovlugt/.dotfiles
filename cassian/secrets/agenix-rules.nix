@@ -8,4 +8,5 @@ in
   "dawarich-api-key.age".publicKeys = [ cassian ];
   "karakeep-api-key.age".publicKeys = [ cassian ];
   "home-assistant-token.age".publicKeys = [ cassian ];
+  "paperless-token.age".publicKeys = [ cassian ];
 }
