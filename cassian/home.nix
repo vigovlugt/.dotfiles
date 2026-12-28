@@ -3,6 +3,7 @@
 {
   imports = [
     ../modules/home/browse.nix
+    ../modules/home/gmail.nix
     ../modules/home/karakeep.nix
     ../modules/home/immich.nix
     ../modules/home/mcp.nix

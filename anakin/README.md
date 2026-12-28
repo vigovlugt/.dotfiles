@@ -112,6 +112,8 @@ Home Assistant needs the Model Context Protocol integration, added in its web in
 
 `modules/home/opencloud.nix` adds OpenCloud's own server, which also runs on the client. Each host has its own app token for the `vigovlugt` account, in `opencloud-token.age`. They expire in December 2036 and are both labelled `Generated via CLI`. Manage them under App Tokens in OpenCloud's account settings.
 
+`modules/home/gmail.nix` adds Google's own Gmail server, for Claude Code only. Both hosts use the same OAuth client and refresh token, in `gmail-oauth.json.age` (`client_id`, `client_secret` and `refresh_token`). The client is `gwscli` in the Google Cloud project `skilled-orbit-519121-b8`. The token has the scopes `gmail.modify` and `gmail.settings.basic`, so it can read, send and trash mail and change filters, but not delete mail permanently. Revoke it under `personal-mode-app` at https://myaccount.google.com/connections.
+
 `modules/home/browse.nix` adds browse, which lets agents use Firefox. It is only on cassian, since it needs a desktop.
 
 ### Claude Code Remote Control

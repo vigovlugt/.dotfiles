@@ -7,6 +7,7 @@
     ../modules/home/git.nix
     ../modules/home/neovim.nix
     ../modules/home/zoxide.nix
+    ../modules/home/gmail.nix
     ../modules/home/karakeep.nix
     ../modules/home/immich.nix
     ../modules/home/mcp.nix

@@ -13,4 +13,5 @@ in
   "miniflux-api-key.age".publicKeys = [ cassian ];
   "immich-api-key.age".publicKeys = [ cassian ];
   "opencloud-token.age".publicKeys = [ cassian ];
+  "gmail-oauth.json.age".publicKeys = [ cassian ];
 }

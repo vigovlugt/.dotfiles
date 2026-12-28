@@ -55,6 +55,11 @@
     file = ./secrets/opencloud-token.age;
     owner = "vigovlugt";
   };
+  # OAuth client and refresh token, the same ones as on anakin, used by modules/home/gmail.nix
+  age.secrets.gmail-oauth = {
+    file = ./secrets/gmail-oauth.json.age;
+    owner = "vigovlugt";
+  };
 
   services.tailscale.extraSetFlags = [ "--accept-dns=false" ];
 
