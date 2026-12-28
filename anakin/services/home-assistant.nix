@@ -11,6 +11,7 @@
       "cast"
       "spotify"
       "mcp_server"
+      "upnp" # router
     ];
     config = {
       default_config = { };
