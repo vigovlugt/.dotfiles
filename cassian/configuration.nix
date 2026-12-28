@@ -7,6 +7,15 @@
 
   networking.hostName = "cassian";
 
+  # There is no SSH host key (sshd is off), so decrypt secrets with the user key
+  age.identityPaths = [ "/home/vigovlugt/.ssh/id_ed25519" ];
+
+  # Memos access token "cassian-mcp", used by modules/home/mcp.nix
+  age.secrets.memos-token = {
+    file = ./secrets/memos-token.age;
+    owner = "vigovlugt";
+  };
+
   services.tailscale.extraSetFlags = [ "--accept-dns=false" ];
 
   # Disable ACPI wake-up for GPP0 and GPP8 to prevent unwanted wake-ups

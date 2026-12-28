@@ -28,6 +28,7 @@
     ./services/radicale.nix
     ./services/memos.nix
     ./services/claude-remote-control.nix
+    ./services/mcp.nix
   ];
 
   boot.kernelPackages = pkgs.linuxPackages_latest;

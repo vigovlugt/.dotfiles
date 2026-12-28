@@ -92,6 +92,10 @@ Users are in `secrets/radicale-users.age`, one `user:password` per line. Look up
 
 Private timeline for quick notes at `https://memos.vigovlugt.com`. The first account created becomes the admin: create it right after deploying, then disable user registration in the settings.
 
+### MCP servers
+
+`modules/home/mcp.nix` configures MCP servers for Claude Code and opencode. Each host has its own Memos access token, named `<host>-mcp` in Memos, in `anakin/secrets/memos-token.age` and `cassian/secrets/memos-token.age` (only the token, no variable name).
+
 ### Claude Code Remote Control
 
 Runs Claude Code sessions in `~/claude`, controlled from https://claude.ai/code or the Claude app. After reinstalling, set it up once on anakin, then restart the service:

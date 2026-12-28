@@ -33,6 +33,7 @@
             ./common/configuration.nix
             ./cassian/hardware-configuration.nix
             ./cassian/configuration.nix
+            agenix.nixosModules.default
             { environment.systemPackages = [ agenix.packages.x86_64-linux.default ]; }
             home-manager.nixosModules.home-manager
             galactus.nixosModules.default
