@@ -14,10 +14,17 @@ in
   # Shared by all coding agents; needs the host to provide the agenix secrets
   programs.mcp = {
     enable = true;
-    servers.memos = {
-      url = "https://memos.vigovlugt.com/mcp";
-    }
-    // bearerAuth "/run/agenix/memos-token";
+    servers = {
+      memos = {
+        url = "https://memos.vigovlugt.com/mcp";
+      }
+      // bearerAuth "/run/agenix/memos-token";
+      # Read-only: timeline, latest location and visits
+      dawarich = {
+        url = "https://dawarich.vigovlugt.com/api/v1/mcp";
+      }
+      // bearerAuth "/run/agenix/dawarich-api-key";
+    };
   };
 
   programs.claude-code = {

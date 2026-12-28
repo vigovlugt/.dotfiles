@@ -23,4 +23,5 @@ in
   "syncthing-cert.pem.age".publicKeys = all;
   "syncthing-gui-password.age".publicKeys = all;
   "memos-token.age".publicKeys = all;
+  "dawarich-api-key.age".publicKeys = all;
 }
