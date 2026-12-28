@@ -98,7 +98,7 @@ Private timeline for quick notes at `https://memos.vigovlugt.com`. The first acc
 
 Dawarich has one API key per account, so `dawarich-api-key.age` is the same on both hosts. After generating a new key in Dawarich (Account > API access), update both files.
 
-`modules/home/karakeep.nix` adds the Karakeep server, which runs on the client. Update it together with Karakeep. Each host has its own API key, named `<host>-mcp` in Karakeep, in `karakeep-api-key.age`. Claude Code on anakin may not use its delete tools.
+`modules/home/karakeep.nix` adds the Karakeep server, which runs on the client. Update it together with Karakeep. Each host has its own API key, named `<host>-mcp` in Karakeep, in `karakeep-api-key.age`.
 
 `modules/home/browse.nix` adds browse, which lets agents use Firefox. It is only on cassian, since it needs a desktop.
 
