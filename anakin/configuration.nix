@@ -26,6 +26,8 @@
     ./services/koito.nix
     ./services/multi-scrobbler.nix
     ./services/radicale.nix
+    ./services/memos.nix
+    ./services/claude-remote-control.nix
   ];
 
   boot.kernelPackages = pkgs.linuxPackages_latest;

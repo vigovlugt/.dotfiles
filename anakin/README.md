@@ -88,6 +88,21 @@ CalDAV and CardDAV server at `https://radicale.vigovlugt.com`. Create calendars 
 
 Users are in `secrets/radicale-users.age`, one `user:password` per line. Look up the password with `agenix -d radicale-users.age`.
 
+### Memos
+
+Private timeline for quick notes at `https://memos.vigovlugt.com`. The first account created becomes the admin: create it right after deploying, then disable user registration in the settings.
+
+### Claude Code Remote Control
+
+Runs Claude Code sessions in `~/claude`, controlled from https://claude.ai/code or the Claude app. After reinstalling, set it up once on anakin, then restart the service:
+
+```bash
+mkdir -p ~/claude && cd ~/claude
+claude                # log in and trust the directory
+claude remote-control # accept the confirmation, then stop it with Ctrl+C
+sudo systemctl restart claude-remote-control
+```
+
 ### Heartbeat
 
 Pings the `anakin-heartbeat` check from `infra/` every 5 minutes, using `HEALTHCHECKSIO_PING_KEY` from the restic secret.

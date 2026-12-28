@@ -11,6 +11,7 @@
 
   home.packages = with pkgs; [
     btop
+    claude-code
   ];
 
   home.stateVersion = "24.11";
