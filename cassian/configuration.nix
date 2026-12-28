@@ -20,6 +20,11 @@
     file = ./secrets/dawarich-api-key.age;
     owner = "vigovlugt";
   };
+  # Karakeep API key "cassian-mcp", used by modules/home/karakeep.nix
+  age.secrets.karakeep-api-key = {
+    file = ./secrets/karakeep-api-key.age;
+    owner = "vigovlugt";
+  };
 
   services.tailscale.extraSetFlags = [ "--accept-dns=false" ];
 

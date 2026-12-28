@@ -6,4 +6,5 @@ in
 {
   "memos-token.age".publicKeys = [ cassian ];
   "dawarich-api-key.age".publicKeys = [ cassian ];
+  "karakeep-api-key.age".publicKeys = [ cassian ];
 }

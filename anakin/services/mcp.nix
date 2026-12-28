@@ -11,4 +11,9 @@
     file = ../secrets/dawarich-api-key.age;
     owner = "vigovlugt";
   };
+  # Karakeep API key "anakin-mcp", used by modules/home/karakeep.nix
+  age.secrets.karakeep-api-key = {
+    file = ../secrets/karakeep-api-key.age;
+    owner = "vigovlugt";
+  };
 }
