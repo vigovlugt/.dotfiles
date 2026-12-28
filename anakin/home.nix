@@ -10,6 +10,7 @@
     ../modules/home/karakeep.nix
     ../modules/home/mcp.nix
     ../modules/home/paperless.nix
+    ../modules/home/radicale.nix
   ];
 
   home.packages = with pkgs; [

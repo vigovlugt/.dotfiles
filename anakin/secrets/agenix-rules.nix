@@ -27,4 +27,5 @@ in
   "karakeep-api-key.age".publicKeys = all;
   "home-assistant-token.age".publicKeys = all;
   "paperless-token.age".publicKeys = all;
+  "radicale-password.age".publicKeys = all;
 }

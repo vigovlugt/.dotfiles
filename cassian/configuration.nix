@@ -35,6 +35,11 @@
     file = ./secrets/paperless-token.age;
     owner = "vigovlugt";
   };
+  # The password from anakin's radicale-users.age, used by modules/home/radicale.nix
+  age.secrets.radicale-password = {
+    file = ./secrets/radicale-password.age;
+    owner = "vigovlugt";
+  };
 
   services.tailscale.extraSetFlags = [ "--accept-dns=false" ];
 

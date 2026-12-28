@@ -9,4 +9,5 @@ in
   "karakeep-api-key.age".publicKeys = [ cassian ];
   "home-assistant-token.age".publicKeys = [ cassian ];
   "paperless-token.age".publicKeys = [ cassian ];
+  "radicale-password.age".publicKeys = [ cassian ];
 }
