@@ -96,6 +96,8 @@ Private timeline for quick notes at `https://memos.vigovlugt.com`. The first acc
 
 `modules/home/mcp.nix` configures MCP servers for Claude Code and opencode. Each host has its own Memos access token, named `<host>-mcp` in Memos, in `anakin/secrets/memos-token.age` and `cassian/secrets/memos-token.age` (only the token, no variable name).
 
+`modules/home/browse.nix` adds browse, which lets agents use Firefox. It is only on cassian, since it needs a desktop.
+
 ### Claude Code Remote Control
 
 Runs Claude Code sessions in `~/claude`, controlled from https://claude.ai/code or the Claude app. After reinstalling, set it up once on anakin, then restart the service:
