@@ -25,7 +25,7 @@
           "0B 7C 9C 1E" = "spotify:album:4TQqRcEliluExEwsmWVenF"; # Choke enough
           "E3 0B 9C 1E" = "spotify:album:6trNtQUgC8cgbWcqoMYkOR"; # Beerbongs & Bentleys
           "C7 B5 9C 1E" = "spotify:album:5mIImcsuqpiSXg8XvFr81I"; # Ballads 1
-          "D7 0D 9C 1E" = "spotify:album:2lIZef4lzdvZkiiCzvPKj7"; # Is this it
+          "D7 0D 9C 1E" = "spotify:album:2lIZef4lzdvZkiiCzvPKj7"; # Brat
           "B9 24 9D 1E" = "spotify:album:4m2880jivSbbyEGAKfITCa"; # Random Access Memories
           "A6 88 9C 1E" = "spotify:album:79dL7FLiJFOO0EoehUHQBv"; # Currents
           "31 3C 9C 1E" = "spotify:album:3C2MFZ2iHotUQOSBzdSvM7"; # Lonerism
@@ -38,10 +38,12 @@
           "F5 EA 9B 1E" = "spotify:album:0XJBeAQSVAZ5yjApvKl2JL"; # Scandinavian boy
           "F4 DA 9C 1E" = "spotify:album:260VIHFdGNsHL3DKUZYYkc"; # Albino
           "8C ED 9C 1E" = "spotify:album:5s0rmjP8XOPhP6HhqOhuyC"; # Stoney
-          "7C E1 E2 2E" = "spotify:album:1G40QqbxYWEeelWqf4hpbI"; # Breakfast in America
+          "7C E1 E2 2E" = "spotify:album:41GuZcammIkupMPKH2OJ6I"; # Astroworld
           "BD 35 9D 1E" = "spotify:album:6pTMhQX8gt1xegiIwo3Ekb"; # Fire on Marzz
-          # TODO: add Astroworld
           # TODO: add Desire, I Want to Turn Into You
+          # TODO: add Popstar
+          # TODO: add Igor
+          # TODO: add To Hell With It
         };
       };
     };
