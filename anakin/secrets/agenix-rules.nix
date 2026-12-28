@@ -30,4 +30,5 @@ in
   "radicale-password.age".publicKeys = all;
   "miniflux-api-key.age".publicKeys = all;
   "immich-api-key.age".publicKeys = all;
+  "opencloud-token.age".publicKeys = all;
 }

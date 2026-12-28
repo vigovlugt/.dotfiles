@@ -12,4 +12,5 @@ in
   "radicale-password.age".publicKeys = [ cassian ];
   "miniflux-api-key.age".publicKeys = [ cassian ];
   "immich-api-key.age".publicKeys = [ cassian ];
+  "opencloud-token.age".publicKeys = [ cassian ];
 }

@@ -7,6 +7,7 @@
     ../modules/home/immich.nix
     ../modules/home/mcp.nix
     ../modules/home/miniflux.nix
+    ../modules/home/opencloud.nix
     ../modules/home/paperless.nix
     ../modules/home/radicale.nix
   ];

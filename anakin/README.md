@@ -110,6 +110,8 @@ Home Assistant needs the Model Context Protocol integration, added in its web in
 
 `modules/home/immich.nix` adds a community Immich server, which also runs on the client. Each host has its own key with all permissions, named `<host>-mcp` in Immich, in `immich-api-key.age`.
 
+`modules/home/opencloud.nix` adds OpenCloud's own server, which also runs on the client. Each host has its own app token for the `vigovlugt` account, in `opencloud-token.age`. They expire in December 2036 and are both labelled `Generated via CLI`. Manage them under App Tokens in OpenCloud's account settings.
+
 `modules/home/browse.nix` adds browse, which lets agents use Firefox. It is only on cassian, since it needs a desktop.
 
 ### Claude Code Remote Control

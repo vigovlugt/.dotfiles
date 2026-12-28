@@ -41,4 +41,9 @@
     file = ../secrets/immich-api-key.age;
     owner = "vigovlugt";
   };
+  # Used by modules/home/opencloud.nix
+  age.secrets.opencloud-token = {
+    file = ../secrets/opencloud-token.age;
+    owner = "vigovlugt";
+  };
 }
