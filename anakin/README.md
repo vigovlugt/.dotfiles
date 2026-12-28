@@ -114,6 +114,8 @@ Home Assistant needs the Model Context Protocol integration, added in its web in
 
 `modules/home/gmail.nix` adds Google's own Gmail server, for Claude Code only. Both hosts use the same OAuth client and refresh token, in `gmail-oauth.json.age` (`client_id`, `client_secret` and `refresh_token`). The client is `gwscli` in the Google Cloud project `skilled-orbit-519121-b8`. The token has the scopes `gmail.modify` and `gmail.settings.basic`, so it can read, send and trash mail and change filters, but not delete mail permanently. Revoke it under `personal-mode-app` at https://myaccount.google.com/connections.
 
+`modules/home/mxroute.nix` adds a community IMAP and SMTP server for `vigo@vigovlugt.com`, which runs on the client. It logs in with the mailbox password, so when that changes at MXroute, update `mxroute-password.age` on both hosts.
+
 `modules/home/browse.nix` adds browse, which lets agents use Firefox. It is only on cassian, since it needs a desktop.
 
 ### Claude Code Remote Control

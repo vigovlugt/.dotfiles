@@ -32,4 +32,5 @@ in
   "immich-api-key.age".publicKeys = all;
   "opencloud-token.age".publicKeys = all;
   "gmail-oauth.json.age".publicKeys = all;
+  "mxroute-password.age".publicKeys = all;
 }

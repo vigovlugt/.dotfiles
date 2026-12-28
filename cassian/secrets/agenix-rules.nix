@@ -14,4 +14,5 @@ in
   "immich-api-key.age".publicKeys = [ cassian ];
   "opencloud-token.age".publicKeys = [ cassian ];
   "gmail-oauth.json.age".publicKeys = [ cassian ];
+  "mxroute-password.age".publicKeys = [ cassian ];
 }

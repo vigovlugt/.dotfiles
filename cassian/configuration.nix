@@ -60,6 +60,11 @@
     file = ./secrets/gmail-oauth.json.age;
     owner = "vigovlugt";
   };
+  # Password of vigo@vigovlugt.com, the same one as on anakin, used by modules/home/mxroute.nix
+  age.secrets.mxroute-password = {
+    file = ./secrets/mxroute-password.age;
+    owner = "vigovlugt";
+  };
 
   services.tailscale.extraSetFlags = [ "--accept-dns=false" ];
 
