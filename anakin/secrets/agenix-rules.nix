@@ -28,4 +28,5 @@ in
   "home-assistant-token.age".publicKeys = all;
   "paperless-token.age".publicKeys = all;
   "radicale-password.age".publicKeys = all;
+  "miniflux-api-key.age".publicKeys = all;
 }

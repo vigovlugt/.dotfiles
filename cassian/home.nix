@@ -5,6 +5,7 @@
     ../modules/home/browse.nix
     ../modules/home/karakeep.nix
     ../modules/home/mcp.nix
+    ../modules/home/miniflux.nix
     ../modules/home/paperless.nix
     ../modules/home/radicale.nix
   ];

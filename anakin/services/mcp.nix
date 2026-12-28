@@ -31,4 +31,9 @@
     file = ../secrets/radicale-password.age;
     owner = "vigovlugt";
   };
+  # Used by modules/home/miniflux.nix
+  age.secrets.miniflux-api-key = {
+    file = ../secrets/miniflux-api-key.age;
+    owner = "vigovlugt";
+  };
 }
