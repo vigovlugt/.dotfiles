@@ -25,6 +25,11 @@
     file = ./secrets/karakeep-api-key.age;
     owner = "vigovlugt";
   };
+  # Home Assistant long-lived access token "cassian-mcp", used by modules/home/mcp.nix
+  age.secrets.home-assistant-token = {
+    file = ./secrets/home-assistant-token.age;
+    owner = "vigovlugt";
+  };
 
   services.tailscale.extraSetFlags = [ "--accept-dns=false" ];
 

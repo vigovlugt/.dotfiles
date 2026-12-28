@@ -25,4 +25,5 @@ in
   "memos-token.age".publicKeys = all;
   "dawarich-api-key.age".publicKeys = all;
   "karakeep-api-key.age".publicKeys = all;
+  "home-assistant-token.age".publicKeys = all;
 }

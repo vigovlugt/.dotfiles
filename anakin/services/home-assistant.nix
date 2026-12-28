@@ -10,6 +10,7 @@
       "samsungtv"
       "cast"
       "spotify"
+      "mcp_server"
     ];
     config = {
       default_config = { };

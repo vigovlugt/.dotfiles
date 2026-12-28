@@ -24,6 +24,11 @@ in
         url = "https://dawarich.vigovlugt.com/api/v1/mcp";
       }
       // bearerAuth "/run/agenix/dawarich-api-key";
+      # Full access: devices, automations and Home Assistant itself. /api/mcp/assist has only the entities exposed to Assist
+      home-assistant = {
+        url = "https://hass.vigovlugt.com/api/mcp";
+      }
+      // bearerAuth "/run/agenix/home-assistant-token";
     };
   };
 
