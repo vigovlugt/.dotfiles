@@ -13,14 +13,10 @@
       "mcp_server"
       "matter"
       "upnp" # router
+      "thread" # discovered through the soundbar, which is the border router
     ];
     config = {
       default_config = { };
-      http = {
-        base_url = "https://hass.vigovlugt.com";
-        use_x_forwarded_for = true;
-        trusted_proxies = "127.0.0.1";
-      };
     };
   };
 
