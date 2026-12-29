@@ -24,12 +24,12 @@
     script = ''
       # dawarich-web.socket must stop too: a request would start Dawarich and PostgreSQL mid-backup
       echo "Stopping services..."
-      systemctl stop opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers miniflux home-assistant koito multi-scrobbler dawarich-web.socket dawarich-web dawarich-sidekiq-all radicale memos
+      systemctl stop opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers miniflux home-assistant matterjs-server koito multi-scrobbler dawarich-web.socket dawarich-web dawarich-sidekiq-all radicale memos
 
-      trap "echo 'Restarting services...'; systemctl start opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers miniflux home-assistant koito multi-scrobbler dawarich-web.socket dawarich-web dawarich-sidekiq-all radicale memos" EXIT
+      trap "echo 'Restarting services...'; systemctl start opencloud postgresql immich-server syncthing paperless-web paperless-consumer paperless-scheduler paperless-task-queue karakeep-web karakeep-workers miniflux home-assistant matterjs-server koito multi-scrobbler dawarich-web.socket dawarich-web dawarich-sidekiq-all radicale memos" EXIT
 
       echo "Starting backup..."
-      restic backup /var/lib/opencloud /var/lib/postgresql /var/lib/immich /var/lib/syncthing /var/lib/paperless /var/lib/karakeep /var/lib/hass /var/lib/private/koito /var/lib/private/multi-scrobbler /var/lib/dawarich /var/lib/radicale /var/lib/memos --exclude /var/lib/immich/thumbs --exclude /var/lib/immich/encoded-video
+      restic backup /var/lib/opencloud /var/lib/postgresql /var/lib/immich /var/lib/syncthing /var/lib/paperless /var/lib/karakeep /var/lib/hass /var/lib/private/matterjs-server /var/lib/private/koito /var/lib/private/multi-scrobbler /var/lib/dawarich /var/lib/radicale /var/lib/memos --exclude /var/lib/immich/thumbs --exclude /var/lib/immich/encoded-video
     '';
   };
 
