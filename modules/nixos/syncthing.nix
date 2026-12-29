@@ -8,7 +8,7 @@
     group = "users";
     dataDir = "/home/vigovlugt";
     settings = {
-      devices.anakin.id = "CZHEWAX-HCNZZ36-QO2CDTM-NGTXMZR-6KVBFSZ-RUCQMX2-TXIC57X-H5TCYQK";
+      devices.anakin.id = "EBEMXHA-54UYAXK-B4QMEDR-Q7WIU7G-EQIZBSG-V62LVTN-262SIHH-XAVNAQW";
       folders.notes = {
         path = "/home/vigovlugt/Documents/notes";
         devices = [ "anakin" ];
