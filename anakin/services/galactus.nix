@@ -16,7 +16,7 @@
       jukebox = {
         device_name = "Q-Series Soundbar";
         album_map = {
-          "01 22 4C 54" = "spotify:album:5WulAOx9ilWy1h8UGZ1gkI"; # Deadbeat
+          "01 22 4C 54" = "spotify:album:7GjVWG39IOj4viyWplJV4H"; # Little Dark Age
           "FE E9 9C 1E" = "spotify:album:0U0Qv2jYtsgGxFDpQJKAxQ"; # Ego death at a bachelorette party
           "E6 0A 9C 1E" = "spotify:album:5vkqYmiPBYLaalcmjujWxK"; # In rainbows
           "16 10 9C 1E" = "spotify:album:3HFbH1loOUbqCyPsLuHLLh"; # Room on fire
@@ -28,20 +28,20 @@
           "D7 0D 9C 1E" = "spotify:album:2lIZef4lzdvZkiiCzvPKj7"; # Brat
           "B9 24 9D 1E" = "spotify:album:4m2880jivSbbyEGAKfITCa"; # Random Access Memories
           "A6 88 9C 1E" = "spotify:album:79dL7FLiJFOO0EoehUHQBv"; # Currents
-          "31 3C 9C 1E" = "spotify:album:3C2MFZ2iHotUQOSBzdSvM7"; # Lonerism
-          "96 9C 9C 1E" = "spotify:album:1DNSmmRLfv97Yjq7MTFWng"; # Innerspeaker
+          "31 3C 9C 1E" = "spotify:album:31qVWUdRrlb8thMvts0yYL"; # The Slow Rush
+          "96 9C 9C 1E" = "spotify:album:2yNaksHgeMQM9Quse463b5"; # Is This It
           "7E BA 9C 1E" = "spotify:album:1amYhlukNF8WdaQC3gKkgL"; # The now now
           "0B 23 9D 1E" = "spotify:album:6dVIqQ8qmQ5GBnJ9shOYGE"; # OK Computer
           "35 4B 9D 1E" = "spotify:album:0NvirtaDCaZU5PAW1O5FDE"; # Humanz
-          "F2 14 9D 1E" = "spotify:album:50Zz8CkIhATKUlQMbHO3k1"; # Whatever people say I am, that's what I'm not
+          "F2 14 9D 1E" = "spotify:album:1GYVNOzwhx1nMcIJDogSNp"; # Death Race for Love
           "A7 25 9C 1E" = "spotify:album:1XkGORuUX2QGOEIL4EbJKm"; # Favourite Worst Nightmare
           "F5 EA 9B 1E" = "spotify:album:0XJBeAQSVAZ5yjApvKl2JL"; # Scandinavian boy
-          "F4 DA 9C 1E" = "spotify:album:260VIHFdGNsHL3DKUZYYkc"; # Albino
+          "F4 DA 9C 1E" = "spotify:album:5QASi5truprBPnmV9KOZEA"; # Fokke
           "8C ED 9C 1E" = "spotify:album:5s0rmjP8XOPhP6HhqOhuyC"; # Stoney
           "7C E1 E2 2E" = "spotify:album:41GuZcammIkupMPKH2OJ6I"; # Astroworld
-          "BD 35 9D 1E" = "spotify:album:6pTMhQX8gt1xegiIwo3Ekb"; # Fire on Marzz
+          "BD 35 9D 1E" = "spotify:album:4Hai0uVzRbyTSaTPzxTY4e"; # French Exit
           # TODO: add Desire, I Want to Turn Into You
-          # TODO: add Popstar
+          # TODO: add Syre
           # TODO: add Igor
           # TODO: add To Hell With It
         };
