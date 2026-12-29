@@ -60,7 +60,8 @@
     };
 
     script = ''
-      restic forget --prune --keep-last 7 --keep-daily 7 --keep-weekly 4 --keep-monthly 6
+      # Group by host only: by default the paths count too, so every change to the backup paths would leave old snapshots behind forever
+      restic forget --prune --group-by host --keep-last 7 --keep-daily 7 --keep-weekly 4 --keep-monthly 6
     '';
   };
 
