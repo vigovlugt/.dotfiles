@@ -12,8 +12,8 @@
   boot.initrd.compressorArgs = [ "--check=crc32" "--lzma2=dict=8MiB" "-9e" ];
   boot.loader.systemd-boot.configurationLimit = lib.mkForce 2;
 
-  # There is no SSH host key (sshd is off), so decrypt secrets with the user key
-  age.identityPaths = [ "/home/vigovlugt/.ssh/id_ed25519" ];
+  # Post-quantum age key, not in the repo (backup in Bitwarden)
+  age.identityPaths = [ "/home/vigovlugt/.config/age/key.txt" ];
 
   # Memos access token "cassian-mcp", used by modules/home/mcp.nix
   age.secrets.memos-token = {

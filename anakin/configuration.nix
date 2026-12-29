@@ -35,6 +35,9 @@
 
   networking.hostName = "anakin";
 
+  # Post-quantum age key, not in the repo (backup in Bitwarden)
+  age.identityPaths = [ "/etc/age/key.txt" ];
+
   services.getty.autologinUser = "vigovlugt";
 
   hardware.graphics.enable = true;

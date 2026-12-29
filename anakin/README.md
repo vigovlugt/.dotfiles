@@ -2,17 +2,19 @@
 
 ## Secrets
 
-Secrets are encrypted with [agenix](https://github.com/ryantm/agenix) in `secrets/` and decrypted to `/run/agenix/` on activation, using anakin's SSH host key. `secrets/agenix-rules.nix` lists who can decrypt each file (cassian's SSH key and anakin's host key).
+Secrets are encrypted with [agenix](https://github.com/ryantm/agenix) in `secrets/` and decrypted to `/run/agenix/` on activation, using anakin's post-quantum age key in `/etc/age/key.txt`. `secrets/agenix-rules.nix` lists who can decrypt each file (cassian's key in `~/.config/age/key.txt` and anakin's key). Both private keys are backed up in Bitwarden.
 
 ```bash
 cd anakin/secrets
-agenix -e gatus.env.age # edit (or create: also add it to agenix-rules.nix)
-agenix -r              # re-encrypt all after changing keys in agenix-rules.nix
+agenix -i ~/.config/age/key.txt -e gatus.env.age # edit (or create: also add it to agenix-rules.nix)
+agenix -i ~/.config/age/key.txt -r              # re-encrypt all after changing keys in agenix-rules.nix
 ```
 
 Services do not restart on a secret change; restart them manually after deploying.
 
-After reinstalling anakin, its SSH host key changes: update `anakin` in `secrets/agenix-rules.nix` (`ssh-keyscan -t ed25519 anakin`) and run `agenix -r` from cassian before deploying.
+After reinstalling anakin, restore `/etc/age/key.txt` from Bitwarden (owner root, mode 600) before deploying. Or generate a new key with `age-keygen -o /etc/age/key.txt`, update `anakin` in `secrets/agenix-rules.nix` and run `agenix -i ~/.config/age/key.txt -r` from cassian.
+
+Do not use SSH keys in `agenix-rules.nix`: they are [not post-quantum](https://age-encryption.org/pq-warning), and age refuses to mix them with post-quantum keys. `agenix -c` only supports SSH keys, so it does not work here.
 
 ## Setup
 
@@ -86,7 +88,7 @@ To get place names, set `PHOTON_API_HOST` in `services.dawarich.environment`. Th
 
 CalDAV and CardDAV server at `https://radicale.vigovlugt.com`. Create calendars and address books in its web interface, then add that URL with the same login in the client (DAVx5, Thunderbird).
 
-Users are in `secrets/radicale-users.age`, one `user:password` per line. Look up the password with `agenix -d radicale-users.age`.
+Users are in `secrets/radicale-users.age`, one `user:password` per line. Look up the password with `agenix -i ~/.config/age/key.txt -d radicale-users.age`.
 
 ### Memos
 
