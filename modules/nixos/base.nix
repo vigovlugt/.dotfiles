@@ -28,6 +28,10 @@
     "flakes"
   ];
 
+  # No offline option manuals (man configuration.nix, nixos-help), they slow down every evaluation.
+  # Normal man pages still work. Use https://search.nixos.org/options instead
+  documentation.nixos.enable = false;
+
   nix.gc = {
     automatic = true;
     dates = "weekly";
