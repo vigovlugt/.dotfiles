@@ -133,17 +133,6 @@ Home Assistant needs the Model Context Protocol integration, added in its web in
 
 `modules/home/browse.nix` adds browse, which lets agents use Firefox. It is only on cassian, since it needs a desktop.
 
-### Claude Code Remote Control
-
-Runs Claude Code sessions in `~/claude`, controlled from https://claude.ai/code or the Claude app. After reinstalling, set it up once on anakin, then restart the service:
-
-```bash
-mkdir -p ~/claude && cd ~/claude
-claude                # log in and trust the directory
-claude remote-control # accept the confirmation, then stop it with Ctrl+C
-sudo systemctl restart claude-remote-control
-```
-
 ### Heartbeat
 
 Pings the `anakin-heartbeat` check from `infra/` every 5 minutes, using `HEALTHCHECKSIO_PING_KEY` from the restic secret.
