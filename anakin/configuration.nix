@@ -28,6 +28,7 @@
     ./services/radicale.nix
     ./services/vdirsyncer.nix
     ./services/memos.nix
+    ./services/t3code.nix
     ./services/mcp.nix
   ];
 

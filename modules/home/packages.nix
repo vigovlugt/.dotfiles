@@ -78,6 +78,7 @@
     kdePackages.dolphin
     comma
     claude-code
+    t3code
     godot
   ];
 }
