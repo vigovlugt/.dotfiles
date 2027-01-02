@@ -90,6 +90,19 @@ CalDAV and CardDAV server at `https://radicale.vigovlugt.com`. Create calendars 
 
 Users are in `secrets/radicale-users.age`, one `user:password` per line. Look up the password with `agenix -i ~/.config/age/key.txt -d radicale-users.age`.
 
+### vdirsyncer
+
+Syncs the Radicale calendar `calendar` with the shared Google calendar "Vigo en Emy" every 10 minutes, in both directions. When both sides changed the same event, Google's version is kept. Everything in the Radicale calendar is visible in the Google one.
+
+The Google login is in `secrets/vdirsyncer-google-oauth.json.age` (`client_id`, `client_secret` and `refresh_token`). It uses the same OAuth client as Gmail (see [MCP servers](#mcp-servers)), but its own refresh token with the scope `calendar`. The project needs the CalDAV API enabled. Revoking `personal-mode-app` in the Google account breaks both.
+
+To get a new refresh token, run `vdirsyncer discover` on a desktop with a config that has a `google_calendar` storage, and take it from the token file.
+
+```bash
+sudo systemctl start vdirsyncer@calendar # sync now
+journalctl -u vdirsyncer@calendar
+```
+
 ### Memos
 
 Private timeline for quick notes at `https://memos.vigovlugt.com`. The first account created becomes the admin: create it right after deploying, then disable user registration in the settings.

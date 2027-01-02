@@ -26,6 +26,7 @@
     ./services/koito.nix
     ./services/multi-scrobbler.nix
     ./services/radicale.nix
+    ./services/vdirsyncer.nix
     ./services/memos.nix
     ./services/claude-remote-control.nix
     ./services/mcp.nix
