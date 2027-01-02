@@ -33,7 +33,7 @@
         {
           name = "Cyberpunk 2077";
           detached = [ "setsid steam steam://rungameid/1091500" ];
-          image-path = "/home/vigovlugt/.config/sunshine/covers/cyberpunk-2077.png"; # not managed by Nix, optional
+          image-path = "${./sunshine-covers/cyberpunk-2077.png}";
         }
       ];
     };
