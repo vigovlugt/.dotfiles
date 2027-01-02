@@ -3,8 +3,8 @@
 {
   xdg.desktopEntries.config = {
     name = "Config";
-    comment = "Open ~/.dotfiles in Cursor";
-    exec = "sh -c \"cursor ~/.dotfiles\"";
+    comment = "Open ~/.dotfiles in VS Code";
+    exec = "sh -c \"code ~/.dotfiles\"";
     terminal = false;
     categories = [ "Utility" ];
   };

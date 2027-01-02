@@ -30,7 +30,7 @@
   # Desktop-specific zsh aliases (merged with shared aliases from modules/home/zsh.nix)
   programs.zsh.shellAliases = {
     windows = "systemctl reboot --boot-loader-entry=auto-windows";
-    config = "cursor ~/.dotfiles";
+    config = "code ~/.dotfiles";
     upgrade-anakin = "nixos-rebuild switch --flake ~/.dotfiles --target-host root@anakin";
     nixdev = "nix develop --command $SHELL";
     collect-garbage = "sudo nix-collect-garbage -d && nix-collect-garbage -d";

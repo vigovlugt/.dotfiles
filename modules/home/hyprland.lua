@@ -75,7 +75,7 @@ hl.window_rule({
 })
 
 hl.window_rule({
-    match = { class = "^(Code|code|code-url-handler|Cursor|cursor|cursor-url-handler)$" },
+    match = { class = "^(Code|code|code-url-handler)$" },
     workspace = "4 silent",
 })
 

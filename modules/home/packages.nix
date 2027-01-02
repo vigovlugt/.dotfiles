@@ -6,7 +6,6 @@
     spotify
     vscode
     # zed-editor
-    code-cursor
     nixd
     nixpkgs-fmt
     htop
